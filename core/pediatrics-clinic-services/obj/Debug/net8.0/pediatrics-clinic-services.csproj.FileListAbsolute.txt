@@ -1,0 +1,17 @@
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-services.deps.json
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-services.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-services.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-contracts.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-persistence.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-contracts.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\bin\Debug\net8.0\pediatrics-clinic-persistence.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.csproj.AssemblyReference.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.AssemblyInfoInputs.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.AssemblyInfo.cs
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.csproj.CoreCompileInputs.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatri.69B559F2.Up2Date
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\refint\pediatrics-clinic-services.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\pediatrics-clinic-services.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-services\obj\Debug\net8.0\ref\pediatrics-clinic-services.dll

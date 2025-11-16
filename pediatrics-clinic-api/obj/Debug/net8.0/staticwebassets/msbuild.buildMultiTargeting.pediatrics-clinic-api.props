@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\pediatrics-clinic-api.props" />
+</Project>

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "pediatrics-clinic-contracts/1.0.0": {
+        "runtime": {
+          "pediatrics-clinic-contracts.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "pediatrics-clinic-contracts/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

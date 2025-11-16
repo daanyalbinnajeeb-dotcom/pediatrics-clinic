@@ -1,0 +1,11 @@
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\bin\Debug\net8.0\pediatrics-clinic-contracts.deps.json
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\bin\Debug\net8.0\pediatrics-clinic-contracts.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\bin\Debug\net8.0\pediatrics-clinic-contracts.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\pediatrics-clinic-contracts.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\pediatrics-clinic-contracts.AssemblyInfoInputs.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\pediatrics-clinic-contracts.AssemblyInfo.cs
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\pediatrics-clinic-contracts.csproj.CoreCompileInputs.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\pediatrics-clinic-contracts.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\refint\pediatrics-clinic-contracts.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\pediatrics-clinic-contracts.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-contracts\obj\Debug\net8.0\ref\pediatrics-clinic-contracts.dll

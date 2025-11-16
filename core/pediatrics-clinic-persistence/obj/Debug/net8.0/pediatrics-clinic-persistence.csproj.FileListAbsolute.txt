@@ -1,0 +1,15 @@
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\bin\Debug\net8.0\pediatrics-clinic-persistence.deps.json
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\bin\Debug\net8.0\pediatrics-clinic-persistence.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\bin\Debug\net8.0\pediatrics-clinic-persistence.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\bin\Debug\net8.0\pediatrics-clinic-contracts.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\bin\Debug\net8.0\pediatrics-clinic-contracts.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.csproj.AssemblyReference.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.AssemblyInfoInputs.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.AssemblyInfo.cs
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.csproj.CoreCompileInputs.cache
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatri.07361220.Up2Date
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\refint\pediatrics-clinic-persistence.dll
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\pediatrics-clinic-persistence.pdb
+C:\Users\daany\OneDrive\Desktop\pediatrics-clinic-server\core\pediatrics-clinic-persistence\obj\Debug\net8.0\ref\pediatrics-clinic-persistence.dll
